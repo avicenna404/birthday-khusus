@@ -72,7 +72,7 @@ export default function App() {
     if (!audioRef.current || !songList || !songList[currentTrackIndex]) return;
     
     const wasPlaying = isPlaying;
-    audioRef.current.src = songList[currentTrackIndex].url;
+    audioRef.current.src = songList[currentTrackIndex].file;
     audioRef.current.load();
     
     if (wasPlaying) {
@@ -403,7 +403,7 @@ export default function App() {
             />
 
             {/* Main content slider with buffer spacings for floating header & footer player */}
-            <main className="flex-grow flex items-center justify-center pt-24 pb-32 px-6 overflow-y-auto">
+            <main className="flex-grow flex items-center justify-center pt-24 pb-32 px-6">
               <AnimatePresence mode="wait">
                 {renderContent()}
               </AnimatePresence>

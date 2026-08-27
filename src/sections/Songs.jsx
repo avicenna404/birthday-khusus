@@ -71,8 +71,12 @@ export default function Songs({
                   <h3 className="font-serif text-base font-bold text-charcoal truncate">{track.title}</h3>
                   <p className="text-xs text-charcoal/60 font-semibold mb-2">{track.artist}</p>
                   
-                  <p className="text-xs text-rose-dark/95 font-serif italic border-l-2 border-rose-light/40 pl-2 py-0.5 mt-1 font-medium bg-rose-50/20 rounded">
+                  <p className="text-xs text-rose-dark/95 font-serif italic border-l-2 border-rose-light/40 pl-2 py-0.5 mt-1 font-medium bg-rose-50/20 rounded mb-2">
                     "{track.quote}"
+                  </p>
+
+                  <p className="text-[11px] text-charcoal/70 font-sans font-medium leading-relaxed">
+                    {track.description}
                   </p>
                 </div>
               </div>

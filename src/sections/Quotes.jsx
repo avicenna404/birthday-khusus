@@ -28,7 +28,7 @@ export default function Quotes({ onNext, data }) {
         </div>
 
         {/* Chat Log Bubble Area */}
-        <div className="flex flex-col gap-1 bg-cream/40 p-4 border border-rose-100/20 rounded-3xl shadow-inner max-h-[48vh] overflow-y-auto">
+        <div className="flex flex-col gap-3 w-full mt-2">
           {data.map((quote, idx) => (
             <QuoteCard
               key={idx}

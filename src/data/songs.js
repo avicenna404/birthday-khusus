@@ -4,25 +4,28 @@ export const songsData = {
       id: 1,
       title: "Secret Door",
       artist: "Arctic Monkeys",
-      cover: "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=300&auto=format&fit=crop&q=60",
-      url: "/music/secret-door.mp3",
-      quote: "Kamu pernah bilang lagu ini..."
+      file: "/music/secret-door.mp3",
+      cover: "/images/secret-door.jpg",
+      quote: "Some songs become memories because of the person we associate with them.",
+      description: "Kamu pernah menceritakan/membicarakan lagu ini, dan sejak itu setiap dengar lagu ini aku langsung inget kamu."
     },
     {
       id: 2,
       title: "Heavy",
       artist: "Birdy",
-      cover: "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=300&auto=format&fit=crop&q=60",
-      url: "/music/heavy.mp3",
-      quote: "I don't really know why, but this sounds like you."
+      file: "/music/heavy.mp3",
+      cover: "/images/heavy.jpg",
+      quote: "Gak tahu kenapa, tapi ini kamu.",
+      description: "Gak tahu kenapa, tapi lagu ini rasanya kamu banget. Vibe-nya selalu ngingetin aku sama kamu."
     },
     {
       id: 3,
       title: "Best Part",
       artist: "Daniel Caesar ft. H.E.R.",
-      cover: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=300&auto=format&fit=crop&q=60",
-      url: "/music/best-part.mp3",
-      quote: "You became one of the best parts of my life."
+      file: "/music/best-part.mp3",
+      cover: "/images/best-part.jpg",
+      quote: "You became one of the best parts of my life.",
+      description: "Lagu ini ngingetin aku sama hubungan kita dan waktu kita jadian."
     }
   ]
 };
