@@ -27,7 +27,7 @@ export default function Plans({ onNext, data }) {
             Our Plans
           </h2>
           <p className="font-serif text-sm md:text-base italic text-charcoal/60 font-semibold">
-            "Beberapa rencana sederhana yang pengen gw wujudin bareng lu."
+            "Beberapa rencana sederhana yang pengen aku wujudin bareng kamu."
           </p>
         </div>
 

@@ -23,7 +23,7 @@ export default function Quotes({ onNext, data }) {
             The Words I Remember
           </h2>
           <p className="font-serif text-sm md:text-base italic text-charcoal/60 font-semibold">
-            "Beberapa obrolan tersimpan rapi di kepala, gw tulis di sini biar kita gak lupa."
+            "Beberapa obrolan tersimpan rapi di kepala, aku simpan di sini biar akunya ga lupa."
           </p>
         </div>
 

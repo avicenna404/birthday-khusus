@@ -26,7 +26,7 @@ export default function BirthdayCandle({ onNext, data }) {
         >
           {/* Tiny emerging flower bud */}
           <div className="w-10 h-10 flex items-center justify-center text-rose-dark bg-rose-50 rounded-full border border-rose-100/50 shadow-inner animate-bounce">
-            🌱
+            🌷
           </div>
 
           <button

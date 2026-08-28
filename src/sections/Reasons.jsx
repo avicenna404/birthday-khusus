@@ -23,7 +23,7 @@ export default function Reasons({ onNext, data }) {
             Why You?
           </h2>
           <p className="font-serif text-sm md:text-base italic text-charcoal/60 font-semibold">
-            "Aku pernah mikir, sebenarnya kenapa aku milih kamu?"
+            "Aku sering mikir, sebenernya kenapa aku milih kamu?"
           </p>
         </div>
 
