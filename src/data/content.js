@@ -13,7 +13,7 @@ export const memoryBook = {
       },
       lateBirthday: {
         title: "Okay... here's the thing.",
-        text: "Aku sebenarnya ga terlalu tahu harus mulai dari mana. Aku juga ga yakin semua yang aku tulis di sini bakal terdengar sebagus yang ada di kepalaku. Kamu tahu sendiri aku bukan orang yang paling jago menjelaskan perasaan. Kadang aku bahkan butuh waktu buat ngerti apa yang sebenarnya aku rasain. Tapi kali ini aku mau coba. Bukan karena aku harus bikin website buat ulang tahun kamu. Bukan juga cuma karena kamu minta aku bikin. Dan jelas bukan karena prinsipnya “yang penting jadi”. Aku bikin ini karena aku pengen punya satu tempat yang isinya tentang kamu, tentang kita, dan tentang hal-hal yang mungkin selama ini susah aku omongin langsung ke kamu. Jadi kalau suatu hari nanti kamu lupa gimana awalnya kita, lupa hal-hal kecil yang pernah kita lewatin, atau bahkan lupa kenapa aku milih kamu... semoga kamu bisa balik ke sini.",
+        text: "Aku sebenarnya ga terlalu tahu harus mulai dari mana. Aku juga ga yakin semua yang aku tulis di sini bakal terdengar sebagus yang ada di kepalaku.\n\nKamu tahu sendiri aku bukan orang yang paling jago menjelaskan perasaan. Kadang aku bahkan butuh waktu buat ngerti apa yang sebenarnya aku rasain. Tapi kali ini aku mau coba. Bukan karena aku harus bikin website buat ulang tahun kamu. Bukan juga cuma karena kamu minta aku bikin. Dan jelas bukan karena prinsipnya “yang penting jadi”.\n\nAku bikin ini karena aku pengen punya satu tempat yang isinya tentang kamu, tentang kita, dan tentang hal-hal yang mungkin selama ini susah aku omongin langsung ke kamu. Jadi kalau suatu hari nanti kamu lupa gimana awalnya kita, lupa hal-hal kecil yang pernah kita lewatin, atau bahkan lupa kenapa aku milih kamu... semoga kamu bisa balik ke sini.",
         buttonText: "Keep going →"
       },
       candle: {
@@ -90,7 +90,7 @@ export const memoryBook = {
         },
         {
           text: "I will always choose you every single day...",
-          context: "Aku gatau kalimat apa yang bisa aku keluarin lagi...."
+          context: "Aku gatau kalimat apa yang bisa aku keluarin lagi...., tapiii YESSS I WANT TO BE WITH U FOREVER SAYAAANNNGGGG"
         }
       ],
       plans: [
@@ -98,15 +98,15 @@ export const memoryBook = {
           id: "01",
           title: "Our First Real Date",
           target: "29 August 2026",
-          story: "Aku pengen banget akhirnya kita bisa ketemu langsung. Jalan-jalan santai, ngobrol langsung tanpa kehalang layar, dan akhirnya bilang 'Akhirnya ketemu juga ya.' Cuma jalan berdua aja udah lebih dari cukup.",
+          story: "AKHIRNYAA kita bisa ketemu langsung. Jalan-jalan santai, ngobrol langsung tanpa kehalang layar, dan akhirnya bilang 'Akhirnya ketemu juga ya (meskipun aku ga ngucapin nya hehe).' Cuma jalan berdua aja udah lebih dari cukup. i'm sowwy aku waktu pertama ketemu bener' kaku, aku pingin kamu yang ngajarin aku secara langsung gimana cara treat kamu dan bagaiamana biar kamu merasa nyaman. ILYSM SAAAAYAAANGGG",
           icon: "calendar"
         },
         {
           id: "02",
-          title: "Make Something Together",
-          target: "Future Project",
-          story: "Kita sama-sama suka ngulik dan bikin sesuatu. Jadi suatu hari nanti aku pengen kita bikin satu project bareng. Gak peduli hasil akhirnya bakal keren atau malah error semua. Aku cuma pengen suatu hari kita buka lagi project itu dan bilang: 'Anjir, ini dulu kita bikin bareng.'",
-          icon: "code"
+          title: "Make More Memories",
+          target: "More Memories To Come",
+          story: "Aku pengen kita punya lebih banyak cerita yang bisa kita inget nantii. ga harus yang besar atau mahal. Bisa jalan-jalan, nyobain tempat baru, foto bareng, ngerjain sesuatu bareng, atau bahkan cuma ngobrol tentang hal-hal random. Karena mungkin yang bakal paling kita inget nanti bukan seberapa besar hal yang kita lakuin, tapi sama siapa kita melakukannya",
+          icon: "heart"
         },
         {
           id: "03",
@@ -118,19 +118,19 @@ export const memoryBook = {
       ],
       innerThoughts: {
         highlight: "Diam aku bukan berarti kosong.",
-        explanation: "Kadang aku emang bingung gimana cara nyampein apa yang aku rasain. Kadang aku overthink, terus milih buat diem dulu.\n\nTapi diemnya aku bukan berarti aku gak peduli.\n\nAku merhatiin banyak hal. Aku inget apa aja yang kamu omongin, dan aku selalu mikirin gimana perasaan kamu.\n\nAku masih belajar gimana caranya jadi pasangan yang lebih baik buat kamu.\n\nMungkin aku gak selalu langsung tahu caranya, tapi aku mau belajar. Karena kamu penting buat aku."
+        explanation: "Kadang aku emang bingung gimana cara nyampein apa yang aku rasain. Kadang aku overthink, terus milih buat diem dulu.\n\nTapi diemnya aku bukan berarti aku ga peduli.\n\nAku merhatiin banyak hal. Aku inget apa aja yang kamu omongin, dan aku selalu mikirin gimana perasaan kamu.\n\nAku masih belajar gimana caranya jadi pasangan yang lebih baik buat kamu.\n\nMungkin aku ga selalu langsung tahu caranya, tapi aku mau belajar. Karena kamu penting buat aku."
       },
       letter: {
         greeting: "Dear Nana,",
         paragraphs: [
-          "Makasih ya udah dateng ke hidup aku. Makasih udah selalu berusaha buat memahami aku, dan makasih buat segala bentuk perhatian kecil yang sering kamu kasih.",
-          "Aku cuma mau kamu tahu, kamu gak harus selalu keliatan oke di depan aku. Kamu boleh capek, boleh lagi bad mood, boleh sedih, dan gak usah ngerasa harus sempurna setiap saat. Aku pengen tetep kenal kamu, bahkan di hari-hari pas kamu ngerasa lagi gak baik-baik aja.",
-          "Aku juga masih terus belajar cara menyayangi kamu dengan benar. Makasih udah sabar nemenin aku proses."
+          "Makasih yaaa saayaaanggg udah dateng ke hidup aku. Makasih udah selalu berusaha buat memahami aku, dan makasih buat segala bentuk perhatian kecil yang sering kamu kasih.",
+          "Aku cuma mau kamu tahu, kamu gak harus selalu keliatan sempurna di depan aku. Kamu boleh capek, boleh bad mood, boleh sedih, dan ga usah ngerasa harus sempurna setiap saat. Aku pengen tetep kenal kamu, bahkan di hari-hari pas kamu ngerasa lagi gak baik-baik aja.",
+          "Aku juga masih terus belajar cara menyayangi kamu dengan benar. terimakasiiii udah sabar nemenin aku proses."
         ],
         signature: "Dengan sayang,"
       },
       ending: {
-        message: "Happy birthday, Nana. Walaupun telat... aku harap hadiah kecil ini bisa jadi sesuatu yang kamu simpan.\n\nAku gak tahu kita bakal sampai sejauh apa. Aku gak tahu hidup bakal membawa kita ke mana. Tapi hari ini aku bersyukur karena pernah mengenal kamu. Bersyukur kamu pernah milih aku. Dan bersyukur aku punya kesempatan buat milih kamu juga.\n\nKalau aku boleh punya satu harapan buat kita... aku gak berharap semuanya selalu sempurna. Aku cuma berharap kita masih punya alasan buat terus bikin cerita baru.",
+        message: "Happy birthday, Nana sayaaanggg. Walaupun telat... aku harap hadiah kecil ini bisa jadi sesuatu yang bisa kamu simpan.\n\nAku gatau kita bakal sampai sejauh apa. Aku gatau hidup bakal membawa kita ke mana. Tapi hari ini aku bersyukur karena pernah mengenal kamu. Bersyukur kamu pernah milih aku. Dan bersyukur aku punya kesempatan buat milih kamu juga.\n\nKalau aku boleh punya satu harapan buat kita... aku ga berharap semuanya selalu sempurna. Aku cuma berharap kita masih punya alasan buat terus bikin cerita baru.",
         subMessage: "This is only our first chapter.",
         bloomPrompt: "Sentuh kuncup bunga di bawah ini buat menumbuhkan sesuatu yang indah... 🌷",
         bloomLabel: "Start Over"
